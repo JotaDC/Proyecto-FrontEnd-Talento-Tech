@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Front-End Js de Talento-Tech</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Encabezado-->
+    <header>
+        <div class="contenedor barra-nav">
+            <div class="logo">3D-Print</div>
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Inicio</a></li>
+
+
+                    <li>
+                        <a href="finalizar.html" class="icono-carrito">
+                            <i class="fa-solid fa-cart-shopping"></i> 
+                            <span class="contador-carrito" id="contador-carrito">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+        <section id="carrito">
+            <h2>Carrito de Compras</h2>
+            <div class="lista-carrito" id="lista-carrito">
+                <!-- Aquí se mostrarán los productos agregados al carrito -->
+            </div>
+            <div class="total">
+               
+                <p>Total: $<span id="total">0.00</span></p>
+                <button id="vaciar-carrito" onclick="vaciarCarrito()">Vaciar Carrito</button>
+                <button id="finalizar-compra" onclick="finalizarCompra()">Finalizar Compra</button>
+
+                
+            </div>
+           
+        </section>
+
+
+
+    <!-- Contenido principal -->
+    <main>
+    
+    <!-- Pie de página -->
+    <footer>
+        <div class="derechos">
+            <p>&copy; 2026 3D-Print Todos los derechos reservados.</p>
+        </div>
+        <div class="redes-sociales">
+
+            <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i> Facebook </a>
+            <a href="https://twitter.com/"><i class="fa-brands fa-x-twitter"></i> Twitter </a>
+            <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i> Instagram </a>
+        </div>
+
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/productos.js"></script>
+    <script src="./js/index.js"></script>
+    <script src="./js/carrito.js"></script>
+    <script src="./js/finalizar.js"></script>
+</body>
+
+</html>
